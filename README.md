@@ -4,7 +4,10 @@
 
 AI agents are powerful, but they shouldn't operate without oversight. **ClawGuard** provides a biometric approval layer for high-risk actions being performed by your AI agents (like deleting files, sending emails, or executing system commands).
 
-![OpenClaw Banner](https://raw.githubusercontent.com/dudutaulois/clawguard/main/assets/banner.png) *(Placeholder for your cool logo)*
+![ClawGuard Banner](assets/logo/banner.png)
+
+## 🦞 Branding
+ClawGuard's identity is built around the "Vigilant Lobster" - symbolizing the precision and protective hold required for safe AI autonomy. You can find our branding assets and guidelines in the [assets/logo](./assets/logo) directory.
 
 ## 🦞 Features
 

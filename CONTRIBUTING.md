@@ -1,6 +1,6 @@
 # Contributing to ClawGuard 🦅
 
-First off, thank you for considering contributing to OpenClaw! It's people like you that make OpenClaw such a great tool.
+First off, thank you for considering contributing to ClawGuard! It's people like you that make ClawGuard such a great tool.
 
 ## How Can I Contribute?
 
