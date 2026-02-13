@@ -1,0 +1,8 @@
+<svg width="300" height="100" viewBox="0 0 300 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(10, 0)">
+    <path d="M30 70C30 70 20 60 20 45C20 30 35 20 50 20C65 20 80 30 80 45C80 60 70 70 70 70" stroke="#FF4B4B" stroke-width="8" stroke-linecap="round"/>
+    <path d="M40 75C40 75 35 85 50 85C65 85 60 75 60 75" stroke="#FF4B4B" stroke-width="8" stroke-linecap="round"/>
+    <rect x="35" y="30" width="30" height="35" rx="5" stroke="#992B2B" stroke-width="4"/>
+  </g>
+  <text x="110" y="65" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="40" font-weight="bold">ClawGuard</text>
+</svg>
